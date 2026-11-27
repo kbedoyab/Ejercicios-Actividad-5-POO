@@ -1,0 +1,23 @@
+@startuml
+class Habitacion {
+  numero: int
+  tarifa: int
+  disponible: bool
+  huesped: dict
+}
+class Hotel {
+  habitaciones: list
+  +obtener(numero)
+  +registrar_ingreso(...)
+  +calcular_salida(numero, fecha)
+  +registrar_salida(numero)
+}
+class HotelApp {
+  +consultar()
+  +ingreso()
+  +salida()
+  +actualizar()
+}
+Hotel "1" o-- "10" Habitacion
+HotelApp --> Hotel
+@enduml

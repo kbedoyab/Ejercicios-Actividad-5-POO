@@ -1,0 +1,22 @@
+@startuml
+class Empleado {
+  nombre: str
+  apellidos: str
+  cargo: str
+  genero: str
+  salario_dia: float
+  dias: int
+  otros: float
+  salud: float
+  pension: float
+  +salario: float
+}
+class NominaApp {
+  empleados: list
+  +form_empleado()
+  +actualizar_tabla()
+  +calcular()
+  +guardar()
+}
+NominaApp "1" o-- "*" Empleado
+@enduml

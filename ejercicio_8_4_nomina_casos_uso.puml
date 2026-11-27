@@ -1,0 +1,18 @@
+@startuml
+left to right direction
+actor Usuario
+rectangle "Gestión de nómina" {
+  (Registrar empleado)
+  (Validar datos)
+  (Consultar nómina)
+  (Calcular salario mensual)
+  (Calcular total nómina)
+  (Guardar Nomina.txt)
+}
+Usuario --> (Registrar empleado)
+(Registrar empleado) --> (Validar datos)
+Usuario --> (Consultar nómina)
+(Consultar nómina) --> (Calcular salario mensual)
+(Calcular salario mensual) --> (Calcular total nómina)
+Usuario --> (Guardar Nomina.txt)
+@enduml

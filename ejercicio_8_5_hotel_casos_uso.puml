@@ -1,0 +1,18 @@
+@startuml
+left to right direction
+actor Usuario
+rectangle "Gestión del hotel" {
+  (Consultar habitaciones)
+  (Registrar ingreso)
+  (Validar habitación y huésped)
+  (Calcular estadía)
+  (Registrar salida)
+  (Liberar habitación)
+}
+Usuario --> (Consultar habitaciones)
+Usuario --> (Registrar ingreso)
+(Registrar ingreso) --> (Validar habitación y huésped)
+Usuario --> (Calcular estadía)
+Usuario --> (Registrar salida)
+(Registrar salida) --> (Liberar habitación)
+@enduml
